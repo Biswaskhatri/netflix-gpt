@@ -2,6 +2,8 @@
 # Netflix-gpt
 - npm create vite@latest netflix-gpt
 - configure tailwind
+- Header
+- login form(if we have many fields in form handling the form can be messy so we can use external library such as formik).
 
 
 # Features 

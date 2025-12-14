@@ -1,12 +1,13 @@
-import { useState } from 'react'
-import './App.css'
+
+import Body from './components/Body.jsx'
 
 function App() {
  
 
   return (
     <>
-     <h1 className='text-2xl text-blue-500 text-center'>Netflix-GPT</h1>
+    <Body />
+
     </> 
   )
 }
